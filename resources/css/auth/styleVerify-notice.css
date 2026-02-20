@@ -1,0 +1,78 @@
+/* Reset básico */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Fondo y centrado (Basado en lo que me pasaste) */
+body {
+    background: linear-gradient(135deg, #1a2a6c 0%, #0099ff 100%);
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px; /* Para que no toque los bordes en móviles */
+}
+
+/* El cuadro blanco central */
+.contenedor {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 420px;       /* Ancho máximo elegante */
+    padding: 40px 30px;     /* Espaciado interno generoso */
+    border-radius: 16px;    /* Bordes redondeados modernos */
+    text-align: center;     /* Todo centrado */
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2); /* Sombra difuminada para profundidad */
+    animation: fadeIn 0.6s ease-out; /* Animación de entrada */
+}
+
+/* Título */
+.contenedor h1 {
+    color: #1a2a6c;         /* Azul oscuro corporativo */
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+/* Párrafos */
+.contenedor p {
+    color: #556;            /* Gris suave para lectura */
+    font-size: 1rem;
+    line-height: 1.6;       /* Buena separación entre líneas */
+    margin-bottom: 10px;
+}
+
+/* Enlace convertido en botón */
+.contenedor a {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 30px;
+    text-decoration: none;
+    color: #0099ff;         /* Texto azul */
+    font-weight: 600;
+    border: 2px solid #0099ff; /* Borde del mismo color */
+    border-radius: 50px;    /* Estilo píldora (redondo) */
+    transition: all 0.3s ease;
+}
+
+/* Efecto al pasar el mouse por el botón */
+.contenedor a:hover {
+    background-color: #0099ff;
+    color: #ffffff;
+    transform: translateY(-2px); /* Se eleva un poquito */
+    box-shadow: 0 5px 15px rgba(0, 153, 255, 0.3); /* Brillo azul */
+}
+
+/* Animación opcional para que aparezca suavemente */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px); /* Empieza un poco más abajo */
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

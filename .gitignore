@@ -1,0 +1,45 @@
+# Dependencias
+/node_modules
+/vendor
+
+# Configuración y Secretos (VITAL)
+.env
+.env.backup
+.env.production
+/auth.json
+/storage/*.key
+
+# Laravel Storage (Limpieza de logs y caché)
+/storage/framework/cache/data/*
+/storage/framework/sessions/*
+/storage/framework/testing/*
+/storage/framework/views/*
+/storage/logs/*
+/storage/pail
+!storage/framework/cache/data/.gitkeep
+!storage/framework/sessions/.gitkeep
+!storage/framework/testing/.gitkeep
+!storage/framework/views/.gitkeep
+!storage/logs/.gitkeep
+
+# Frontend y compilación
+/public/build
+/public/hot
+/public/storage
+
+# Docker y Entorno
+.docker/
+docker-compose.override.yml
+Homestead.json
+Homestead.yaml
+
+# Editores y Sistema
+.DS_Store
+Thumbs.db
+/.vscode
+/.idea
+/.fleet
+/.nova
+/.zed
+.phpunit.result.cache
+/.phpunit.cache
